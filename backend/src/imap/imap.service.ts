@@ -20,7 +20,7 @@ export class ImapService {
     private readonly logger = new Logger(ImapService.name);
     private pool = new Map<string, PoolEntry>();
 
-    private connection = new IORedis(process.env.REDIS_URL || 'redis://127.0.0.1:6379', {
+    private connection = new IORedis(process.env.REDIS_URL || 'rediss://red-d30p6kfdiees7386s930:LT7P6CUqHEEbUsZAFat46mL65yYk0Ghk@singapore-keyvalue.render.com:6379', {
         maxRetriesPerRequest: null,
     });
     private imapQueue: Queue;
