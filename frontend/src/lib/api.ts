@@ -1,4 +1,4 @@
-const API_BASE = 'http://localhost:5000';
+const API_BASE = 'https://lucid-assignment.onrender.com';
 
 export async function getEmails(accountId: string, page: number, limit = 20) {
   const res = await fetch(
